@@ -1,5 +1,24 @@
 # Tessera
 
+Software to enable an inexpensive ESP32 screen to control smart home devices though Home Assistant
+
+## Table of contents
+
+- [Features](#features)
+- [Hardware](#hardware)
+- [Toolchain](#toolchain)
+- [Requirements](#requirements)
+- [Setup](#setup)
+- [Updating over the air (OTA)](#updating-over-the-air-ota)
+- [Running multiple panels](#running-multiple-panels)
+- [Working with an LLM (recommended)](#working-with-an-llm-recommended)
+- [Adding devices](#adding-devices)
+- [Icons](#icons)
+- [Known setup notes](#known-setup-notes)
+- [Project layout](#project-layout)
+
+---
+
 A Home Assistant wall-panel controller for the **Guition ESP32-S3-4848S040** — a 4" 480×480 capacitive-touch display. Tessera shows a grid of device tiles that toggle Home Assistant entities over the WebSocket API, plus indoor/outdoor temperatures and a full thermostat control view.
 
 > **Why "Tessera"?** A *tessera* is a single small tile used to build a mosaic. The name fits a screen made of device tiles — and the configuration array that defines them is, fittingly, called `MOSAIC[]`.
@@ -305,6 +324,10 @@ serial_read.py   serial-monitor helper (reads the boot log over USB)
 platformio.ini, partitions_16MB_ota.csv
 ```
 
+## Contributing
+
+Open an issue before a large change.
+
 ## License
 
-[MIT](LICENSE).
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
